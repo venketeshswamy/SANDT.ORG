@@ -1,0 +1,4 @@
+User-agent:*
+Disalow:/wp-admin/
+Sitemap:https://productiontest.sandt.org/sitemap.xml
+Sitemap:https://productiontest.sandt.org/?sitemap.xml
